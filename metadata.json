@@ -1,0 +1,5 @@
+{
+  "name": "MacroSight: AI Macro Tracker",
+  "description": "An AI-powered application that analyzes food from photos to provide instant macro and calorie tracking.",
+  "requestFramePermissions": []
+}
